@@ -5,9 +5,11 @@ Portfolio-grade marketplace analytics capstone answering: **Where is QuickCart s
 > Status: reproducible synthetic-data project. Run the pipeline to populate the evidence-backed findings below.
 > ## Live application
 
+## Live application
+
 **Streamlit dashboard:** https://quickcart-marketplace-optimization.streamlit.app
 
-**GitHub repository:**https://github.com/Aakanshak/quickcart-marketplace-optimization
+**GitHub repository:** https://github.com/Aakanshak/quickcart-marketplace-optimization
 
 ## Executive snapshot
 
