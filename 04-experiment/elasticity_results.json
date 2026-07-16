@@ -1,0 +1,9 @@
+{
+  "surge_coefficient": -0.36378110435579153,
+  "ci_low": -0.3774650278362843,
+  "ci_high": -0.3500971808752988,
+  "p_value": 0.0,
+  "r_squared": 0.8172529215549942,
+  "n_zone_hours": 43200,
+  "interpretation": "Association after zone/time/gap controls; not causal because surge is endogenous to pressure."
+}

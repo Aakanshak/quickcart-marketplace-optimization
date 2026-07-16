@@ -1,0 +1,18 @@
+{
+  "control_rate": 0.5876864005714796,
+  "treatment_rate": 0.6523558082859464,
+  "absolute_lift": 0.06466940771446683,
+  "relative_lift": 0.11004067416156116,
+  "welch_t_stat": 10.511744726779588,
+  "p_value": 4.038654321813867e-25,
+  "cluster_bootstrap_ci_low": 0.050653360440691464,
+  "cluster_bootstrap_ci_high": 0.07511874100446314,
+  "required_requests_per_arm": 740,
+  "achieved_power_for_12pct_relative_lift": 1.0,
+  "treatment_requests": 49240,
+  "control_requests": 44796,
+  "incremental_orders": 3184.3216358603468,
+  "total_payout": 16232.48,
+  "cost_per_incremental_order": 5.097625760286704,
+  "incremental_gross_bookings": 79608.04089650867
+}
