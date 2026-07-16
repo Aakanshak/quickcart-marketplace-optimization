@@ -6,6 +6,7 @@ Portfolio-grade marketplace analytics capstone answering: **Where is QuickCart s
 > ## Live application
 
 **Streamlit dashboard:** https://quickcart-marketplace-optimization.streamlit.app/
+
 **GitHub repository:**https://github.com/Aakanshak/quickcart-marketplace-optimization
 
 ## Executive snapshot
